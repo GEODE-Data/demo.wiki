@@ -1,20 +1,23 @@
 
 [<img src="images/geode.svg" alt="geode_logo" width="70%"/>](https://www.geode.energy/)
 
-1. <a href="#what">What Is GEODE?</a>
-1. <a href="#purpose">What Is GEODE For?</a>
+1. <a href="#what-is-geode">What is GEODE?</a>
+1. <a href="#what-is-geodes-purpose">What is GEODE for?</a>
+1. <a href="#what-is-this-github-project">What is this project for?</a>
 
-<a id="what" />
+<a id="what-is-geode" />
 
 ## What Is GEODE?
 
 GEODE is a first-of-its-kind collaboration led by Project InnerSpace and The Society of Petroleum Engineers, and funded by the U.S. Department of Energy.
 
-<a id="purpose">
+<a id="what-is-geodes-purpose" />
 
 ## What is GEODE's purpose?
 
 The GEODE project brings together subject-matter experts from the oil + gas and geothermal industries to research, develop, and deploy geothermal technology.
+
+<a id="what-is-this-github-project" />
 
 ## What is this github project?
 
