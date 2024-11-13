@@ -22,10 +22,10 @@ Your job as a moderator is to make sure the data in the repository stays organiz
 
 2. Are the files being merged in a good directory structure that conforms to other files uploaded in the repository?  Todo: create file / directory naming standards page
 
-3. Are file and directory names adhearing to a standard naming convention so they work on various operating systems.  For example, they should not contain special characters, spaces or be mixed case.  Also, directories shouldn't start with an underscore.  Todo: create file / directory naming standards page   
+3. Are file and directory names adhearing to a standard naming convention so they work on various operating systems.  For example, they should not contain special characters, spaces, or be mixed case.  Todo: create file / directory naming standards page
 
 <a id="issues" />
 
 ## Issues
 
-If you need to ask someone to make changes before you can merge them, please remember to be patient and above all nice.  Remember many of the people beaing asked to manage the data are volunteers and not technical.  Keeping a friendly tone and being patient will go a long way.
+If you need to ask someone to make changes before you can merge them, please remember to be patient and above all nice.  Remember many of the people being asked to manage the data are volunteers and not technical.  Keeping a friendly tone and being patient will go a long way.
