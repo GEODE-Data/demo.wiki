@@ -1,5 +1,10 @@
 
-[<img src="images/geode.svg" alt="geode_logo" width="70%"/>](https://www.geode.energy/)
+[
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/geode_dark.svg"/>
+        <img src="images/geode.svg" alt="geode_logo" width="70%"/>
+    </picture>
+](https://www.geode.energy/)
 
 1. <a href="#what-is-geode">What is GEODE?</a>
 1. <a href="#what-is-geodes-purpose">What is GEODE for?</a>
