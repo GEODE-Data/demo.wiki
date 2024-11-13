@@ -37,19 +37,19 @@ Once created, you will be on a local copy of the project on your own account wit
 
 ![screenshot-fork-sync](images/screenshots/fork_sync.png?raw=true)
 
-2. In your refreshed local copy, click on the add file button.
-
-![screenshot-fork-sync](images/screenshots/fork_sync.png?raw=true)
-
-3. Get the folder structure and files orgainized on your machine following the [The File and Directory Guidelines](File-Directory-Naming-Guide).  
+2. Get the folder structure and files orgainized on your machine following the [The File and Directory Guidelines](File-Directory-Naming-Guide).  
 
 ![screenshot-files-structure](images/screenshots/files_structure.png?raw=true)
 
-4. Upload the root folder.  GitHub will add all subfolders and files found in the folder as well as the dropped folder.
+3. In your refreshed local copy, click on the add file button.
 
 ![screenshot-files-upload-select](images/screenshots/files_upload_select.png?raw=true)
 
+4. Drag and drop your folder into the box or select it using the link.  GitHub will add all subfolders and files found in the folder as well as the dropped folder.
+
 ![screenshot-files-upload-drop](images/screenshots/files_drop.png?raw=true)
+
+Then click commit to add the files to your local copy.
 
 ![screenshot-files-upload-commit](images/screenshots/files_commit.png?raw=true)
 
