@@ -16,13 +16,15 @@ If you have been asked to participate in managing the data in this repository yo
 
 ## Uploading
 
-There are several ways you can upload files in github.  This guide will focus on using the built-in website in a browser.  This approach is the easiest, and takes the least amount of space.  Fundamentally, all approaches use the basic moderation flow built into GitHub.  Fork the project, make local changes, submit a pull request.  Please only submit pull requests if you have been asked to.
+There are several ways you can upload files in GitHub.  This guide will focus on using the built-in moderation flow on github.com which can be used in any browser.  This approach is the easiest, and takes the least amount of space.  Fundamentally, all approaches use the basic moderation steps built into GitHub.  Fork the project, make local changes, submit a pull request.  Please only submit pull requests if you have been asked to.
 
 todo: add screenshots and walk through the flow
 
-1. Start by forking the project.  Forking a project will make a copy of it under your user account where you can make modifications to the files.  Once you fork the project once, you can re-use the same local copy for all future change requests.
+0. Start by forking the project.  Forking a project will make a copy of it under your user account where you can make modifications to the files.  Once you fork the project once, you can re-use the same local copy for all future change requests.
 
-2. In your local copy, click on the add file button.
+1. Make sure your local copy is current by pulling any changes
+
+2. In your refreshed local copy, click on the add file button.
 
 3. Change the folder to what makes sense.  
 
