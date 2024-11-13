@@ -19,7 +19,7 @@ The GEODE project brings together subject-matter experts from the oil + gas and 
 
 <a id="what-is-this-github-project" />
 
-## What is this github project?
+## What is this GitHub project?
 
 This project hosts the supporting data files needed for the project.  More information can be found on the [GEODE Website](https://www.geode.energy/)
 
