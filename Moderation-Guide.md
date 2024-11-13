@@ -1,0 +1,31 @@
+[<img src="images/geode.svg" alt="geode_logo" width="70%"/>](https://www.geode.energy/)
+
+1. <a href="#getting-started">Getting Started</a>
+1. <a href="#moderating">Moderating</a>
+1. <a href="#issues">Issues</a>
+
+Essentially, moderation in GitHub is merging changes between a users local forked project and the main project.
+
+<a id="getting-started" />
+
+## Getting Started
+
+In order to moderate you will need to have a user account on github.com and be added as a contributor to this project.  Please never share your password or use a shared account.
+
+<a id="moderating" />
+
+## Moderating
+
+Your job as a moderator is to make sure the data in the repository stays organized and safe to use to the best of your ability.  You will need to work with the data maintiners to fix any problems before merging.  The following is a simple checklist of things to check:
+
+1. Are the files being uploaded data files?  You should never merge files with extenisons like .exe, .com, .bat, or .sh.  Uploaded files, with rare exception should be data files with extensions like .csv, .xls etc.
+
+2. Are the files being merged in a good directory structure that conforms to other files uploaded in the repository?  Todo: create file / directory naming standards page
+
+3. Are file and directory names adhearing to a standard naming convention so they work on various operating systems.  For example, they should not contain special characters, spaces or be mixed case.  Also, directories shouldn't start with an underscore.  Todo: create file / directory naming standards page   
+
+<a id="issues" />
+
+## Issues
+
+If you need to ask someone to make changes before you can merge them, please remember to be patient and above all nice.  Remember many of the people beaing asked to manage the data are volunteers and not technical.  Keeping a friendly tone and being patient will go a long way.

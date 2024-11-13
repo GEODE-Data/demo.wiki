@@ -1,0 +1,37 @@
+[<img src="images/geode.svg" alt="geode_logo" width="70%"/>](https://www.geode.energy/)
+
+1. <a href="#getting-started">Getting Started</a>
+1. <a href="#uploading">Uploading</a>
+1. <a href="#issues">Issues</a>
+
+Essentially, data management is maintaining the files and directories in the project.  Most common operations are to add new files, remove old unsed files and organize them into directories.
+
+<a id="getting-started" />
+
+## Getting Started
+
+If you have been asked to participate in managing the data in this repository you will need to have a user account on github.com.  Please never share your password or use a shared account.
+
+<a id="uploading" />
+
+## Uploading
+
+There are several ways you can upload files in github.  This guide will focus on using the built-in website in a browser.  This approach is the easiest, and takes the least amount of space.  Fundamentally, all approaches use the basic moderation flow built into GitHub.  Fork the project, make local changes, submit a pull request.  Please only submit pull requests if you have been asked to.
+
+todo: add screenshots and walk through the flow
+
+1. Start by forking the project.  Forking a project will make a copy of it under your user account where you can make modifications to the files.  Once you fork the project once, you can re-use the same local copy for all future change requests.
+
+2. In your local copy, click on the add file button.
+
+3. Change the folder to what makes sense.  
+
+4. Drag a set of files to be uploaded.
+
+5. Submit a pull request
+
+<a id="issues" />
+
+## Issues
+
+You will get feedback from moderators if they need you to make changes.  Moderators will be looking for a folder naming convention that helps organize the different data files to be more meaningful.  They will also be making sure only certian types of files are accepted.  For example, no executable files like .exe, .bat, or .sh.  If you are asked to make changes simply refresh your copy  and follow the same process above again and re-issue your pull request.  Please remember to have a friendly tone and be patient.  Many moderators are volunteering their time or also doing their main job.

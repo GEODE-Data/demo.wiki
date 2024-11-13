@@ -23,3 +23,6 @@ The GEODE project brings together subject-matter experts from the oil + gas and 
 
 This project hosts the supporting data files needed for the project.  More information can be found on the [GEODE Website](https://www.geode.energy/)
 
+## Project roles, responsibilities and usage
+
+While this project is intented for open access availability of all data files, there are restrictions on who should upload and manage the files.  Project InnerSpace will be responsible for the people who will be uploading and managing the data.  The society of petroleum engineers will be responsible for repository setup management and moderation.  If you have been hired for managing the files jump to < todo: insert link to volunteer instructions >
