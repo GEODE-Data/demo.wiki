@@ -1,4 +1,9 @@
-[<img src="images/geode.svg" alt="geode_logo" width="70%"/>](https://www.geode.energy/)
+[
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="wiki/images/geode_dark.svg"/>
+        <img src="images/geode.svg" alt="geode_logo" width="70%"/>
+    </picture>
+](https://www.geode.energy/)
 
 1. <a href="#getting-started">Getting Started</a>
 1. <a href="#moderating">Moderating</a>
