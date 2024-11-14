@@ -37,7 +37,7 @@ Once created, you will be on a local copy of the project on your own account wit
 
 > ![screenshot-fork-sync](images/screenshots/fork_sync.png?raw=true)
 
-2. Get the folder structure and files orgainized on your machine following the [The File and Directory Guidelines](File-Directory-Naming-Guide).  
+2. Get the folder structure and files orgainized on your machine following the [The File and Directory Guidelines](File-and-Directory-Guide).  
 
 > ![screenshot-files-structure](images/screenshots/files_structure.png?raw=true)
 
@@ -67,4 +67,4 @@ If all goes well, moderators will merge in your changes.
 
 ## Issues
 
-You will get feedback from moderators if they need you to make changes.  Moderators will be looking for a folder naming convention that helps organize the different data files to be more meaningful.  They will also be making sure only certian types of files are accepted.  For example, no executable files like .exe, .bat, or .sh.  If you are asked to make changes simply refresh your copy  and follow the same process above again and re-issue your pull request.  Please remember to have a friendly tone and be patient.  Many moderators are volunteering their time or also doing their main job.  See [The File and Directory Guidelines](File-Directory-Naming-Guide) for the main things moderators will be validating.
+You will get feedback from moderators if they need you to make changes.  Moderators will be looking for a folder naming convention that helps organize the different data files to be more meaningful.  They will also be making sure only certian types of files are accepted.  For example, no executable files like .exe, .bat, or .sh.  If you are asked to make changes simply refresh your copy  and follow the same process above again and re-issue your pull request.  Please remember to have a friendly tone and be patient.  Many moderators are volunteering their time or also doing their main job.  See [The File and Directory Guidelines](File-and-Directory-Guide) for the main things moderators will be validating.
