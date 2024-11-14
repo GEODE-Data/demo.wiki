@@ -25,9 +25,9 @@ There are several ways you can upload files in GitHub.  This guide will focus on
 
 0. Start by forking the project.  Forking a project will make a copy of it under your user account where you can make modifications to the files.  Once you fork the project once, you can re-use the same local copy for all future change requests.
 
-![screenshot-select-fork](images/screenshots/select_fork.png?raw=true "Create Fork Step 1")
+> ![screenshot-select-fork](images/screenshots/select_fork.png?raw=true "Create Fork Step 1")
 
-![screenshot-create-fork](images/screenshots/create_fork.png?raw=true "Create Fork Step 2")
+> ![screenshot-create-fork](images/screenshots/create_fork.png?raw=true "Create Fork Step 2")
 
 Once created, you will be on a local copy of the project on your own account with whatever name you gave when creating (first circle).  You will also have a quick link back to the main project (second circle). And last, you will have a message indicating your copy's state from the main repo (third circle).
 
