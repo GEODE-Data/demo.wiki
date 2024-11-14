@@ -1,7 +1,7 @@
 [
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="wiki/images/geode_dark.svg"/>
-        <img src="images/geode.svg" alt="geode_logo" width="70%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="images/geode_dark.svg?raw=true&sanitize=true"/>
+        <img src="images/geode.svg?raw=true&sanitize=true" alt="geode_logo" width="70%"/>
     </picture>
 ](https://www.geode.energy/)
 

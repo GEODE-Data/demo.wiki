@@ -41,11 +41,11 @@ Once created, you will be on a local copy of the project on your own account wit
 
 ![screenshot-files-structure](images/screenshots/files_structure.png?raw=true)
 
-3. In your refreshed local copy, click on the add file button.
+3. In your refreshed local copy, click on the upload files button.
 
 ![screenshot-files-upload-select](images/screenshots/files_upload_select.png?raw=true)
 
-4. Drag and drop your folder into the box or select it using the link.  GitHub will add all subfolders and files found in the folder as well as the dropped folder.
+4. Drag and drop your folder into the box or select it using the link.  GitHub will add all subfolders and files found in the folder as well as the dropped folder.  In this case, I am going to drop the oil folder from the structure shown above.
 
 ![screenshot-files-upload-drop](images/screenshots/files_drop.png?raw=true)
 
@@ -67,4 +67,4 @@ If all goes well, moderators will merge in your changes.
 
 ## Issues
 
-You will get feedback from moderators if they need you to make changes.  Moderators will be looking for a folder naming convention that helps organize the different data files to be more meaningful.  They will also be making sure only certian types of files are accepted.  For example, no executable files like .exe, .bat, or .sh.  If you are asked to make changes simply refresh your copy  and follow the same process above again and re-issue your pull request.  Please remember to have a friendly tone and be patient.  Many moderators are volunteering their time or also doing their main job.
+You will get feedback from moderators if they need you to make changes.  Moderators will be looking for a folder naming convention that helps organize the different data files to be more meaningful.  They will also be making sure only certian types of files are accepted.  For example, no executable files like .exe, .bat, or .sh.  If you are asked to make changes simply refresh your copy  and follow the same process above again and re-issue your pull request.  Please remember to have a friendly tone and be patient.  Many moderators are volunteering their time or also doing their main job.  See [The File and Directory Guidelines](File-Directory-Naming-Guide) for the main things moderators will be validating.
