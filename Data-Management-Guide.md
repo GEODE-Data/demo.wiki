@@ -21,7 +21,8 @@ If you have been asked to participate in managing the data in this repository yo
 
 ## Uploading
 
-There are several ways you can upload files in GitHub.  This guide will focus on using the built-in moderation flow on github.com which can be used in any browser.  This approach is the easiest, and takes the least amount of space.  Fundamentally, all approaches use the basic moderation steps built into GitHub.  Fork the project, make local changes, submit a pull request.  Please only submit pull requests if you have been asked to.
+There are several ways you can upload files in GitHub.  This guide will focus on using the built-in moderation flow on github.com which can be used in any browser.  This approach is the easiest, and takes the least amount of space.  Fundamentally, all approaches use the basic moderation steps built into GitHub.  Fork the project, make local changes, submit a pull request.  
+NOTE: Please only submit pull requests if you have been asked to help manage files for this project.
 
 0. Start by forking the project.  Forking a project will make a copy of it under your user account where you can make modifications to the files.  Once you fork the project once, you can re-use the same local copy for all future change requests.
 
@@ -45,7 +46,7 @@ Once created, you will be on a local copy of the project on your own account wit
 
 > ![screenshot-files-upload-select](images/screenshots/files_upload_select.png?raw=true)
 
-4. Drag and drop your folder into the box or select it using the link.  GitHub will add all subfolders and files found in the folder as well as the dropped folder.  In this case, I am going to drop the oil folder from the structure shown above.
+4. Drag and drop your folder into the box or select it using the link.  GitHub will add all subfolders and files found in the folder as well as the dropped or selected folder.  In this case, I am going to drop the oil folder from the structure shown above in step 2.
 
 > ![screenshot-files-upload-drop](images/screenshots/files_drop.png?raw=true)
 
