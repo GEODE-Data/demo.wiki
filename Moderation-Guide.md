@@ -36,4 +36,4 @@ Your job as a moderator is to make sure the data in the repository stays organiz
 
 ## Issues
 
-If you need to ask someone to make changes before you can merge them, please remember to be patient and above all nice.  Remember many of the people being asked to manage the data are volunteers and not technical.  Keeping a friendly tone and being patient will go a long way.
+If you need to ask someone to make changes before you can merge them, please remember to be patient, and above all nice.  Remember, many of the people being asked to manage the data are volunteers and not technical.  Keeping a friendly tone and being patient will go a long way.
